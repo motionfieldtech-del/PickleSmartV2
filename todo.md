@@ -1,0 +1,221 @@
+# Project TODO
+
+- [x] 建立繁體中文 PickleSmart 首頁與行動優先版面
+- [x] 顯示今日活動資訊與今日參加人數
+- [x] 實作「我要參加」可切換的本機互動狀態
+- [x] 實作「今日分組」、「輪轉排程」、「活動回饋」的首頁按鈕回饋
+- [x] 調整專屬主題色彩、標籤與底部導覽呈現
+- [x] 產生 PickleSmart 專屬 App 圖示並更新 App 品牌設定
+- [x] 執行型別檢查與首頁預覽驗證
+- [x] 建立「今日分組」詳細頁，並保留既有首頁功能不變
+- [x] 建立示範球員名單與大型球員資訊卡片
+- [x] 實作平均人數、球技平衡、避免連續同組與男女混合的智慧分組邏輯
+- [x] 實作智慧分組、重新分組與確認分組的完整互動流程
+- [x] 驗證今日分組流程並建立第二階段版本
+- [x] 建立「今日輪轉排程」詳細頁，並保留既有功能不變
+- [x] 建立 12 位示範球員、3 面球場、4 輪且每場 4 人的輪轉資料模型
+- [x] 實作可替換的示範輪轉策略，降低重複同場、增加搭配多樣性與球場輪替
+- [x] 實作下一輪、查看完整排程與重新產生輪轉操作
+- [x] 執行輪轉排程互動測試與 TypeScript 型別檢查
+- [x] 驗收首頁、今日分組與輪轉排程的完整互動流程
+- [x] 驗收手機尺寸下的按鈕可見性、版面與操作範圍
+- [x] 回報驗收結果與發現問題，不修改現有功能或設計
+- [x] 驗證 PickleSmart MVP V0.1 的 Expo Go iPhone 連線與啟動方式
+- [x] 產生 iPhone 可掃描的 Expo Go QR Code 與 MVP 使用指南
+- [x] 交付 MVP V0.1 的專案版本、連結與 iOS 安裝方式說明
+- [x] 驗證 iPhone 可直接點擊的 Expo Go 深連結與連線條件
+- [x] 提供 MVP V0.1 的 iPhone 實機開啟步驟，不修改功能
+- [x] 確認 iOS 獨立安裝、EAS Build 與 Apple Developer 的必要條件
+- [x] 驗證今天可用的最快 iPhone 操作方案，不修改 MVP 功能
+- [x] 交付 iPhone 安裝方式、帳號需求與直接開啟連結
+- [x] 驗證目前 MVP 保留功能與 iPhone Expo Go 個人測試流程
+- [x] 核對使用者要求流程中已實作與未實作的項目，不新增功能
+- [x] 整理未來轉為獨立 iOS App 的最少準備步驟
+- [x] 提供可直接開始的 iPhone 測試步驟與 QR Code
+- [x] 診斷 PickleSmart Expo／Metro 8081 監聽與公開端點狀態
+- [x] 修復開發服務並實際驗證公開 iOS Expo manifest 可連線
+- [x] 重新產生已驗證的 Expo Go 連結與 QR Code
+- [x] 依序診斷 Metro、8081 LISTEN、本機 HTTP、公開 URL 與 iOS Expo manifest
+- [x] 找出並修復 8081 停止監聽的原因，不修改 MVP 功能
+- [x] 回報嚴格連線驗證結果，不重新產生 QR Code
+- [x] 實測 8081 本機與公開 entry.bundle 的 HTTP 回應、內容型別與 bundle 內容
+- [x] 修復 Metro bundle 連線或改用 Expo 官方 tunnel，不修改 MVP 功能
+- [x] 以實測 entry.bundle 結果提供 Expo Go 連結，不產生 QR Code
+- [x] 逐項診斷 Metro、8081、localhost、Tunnel、manifest 與 entry.bundle
+- [x] 僅在 Tunnel 離線時重啟 Metro 與 Expo Tunnel（本次已在線，未重啟）
+- [x] 回報逐項實測結果並提供新的 Expo Go 連結
+- [x] V0.2 規劃：影片上傳暫停且不納入功能、資料結構或 API 範圍
+- [x] V0.2 規劃：盤點 V0.1 完成能力、缺口與可維持不動的結構
+- [x] V0.2 規劃：定義球員報到、名單確認、分組確認與逐輪執行的優先順序
+- [x] V0.2 規劃：制定實際球場流程的驗收測試項目
+- [x] V0.2 P0：建立球員「報到／已報到」單次報到與人數提示流程
+- [x] V0.2 P0：建立今日球員確認與未滿 12 人可分組的提示
+- [x] V0.2 P1：建立分組確認後前往輪轉執行的交接流程
+- [x] V0.2 P1：建立主持人完成本輪確認後才可進入下一輪的流程
+- [x] V0.2 P2：建立現場流程防誤觸與返回提示
+- [ ] V0.2：執行互動、型別與 iPhone 實機可用性驗證
+- [x] 在首頁底部加入「程式開發者：陳品言」署名
+- [x] 驗證首頁署名與既有互動不受影響
+- [x] 驗證「我要參加→報到→名單確認→智慧分組→輪轉→下一輪→完成本輪」流程
+- [x] 驗證未滿 12 人時的報到、提示與示範分組流程
+- [ ] 驗證 iPhone Expo Go 所需的 manifest 與 entry.bundle 連線
+- [x] 回報 V0.2 實機驗證結果、發現問題與修正內容
+- [x] 診斷 Expo Tunnel／HTTPS／iOS bundle 載入穩定性，不修改核心功能（完整公開 bundle 下載未通過）
+- [ ] 評估 EAS／TestFlight 測試版所需帳號、簽署與專案設定
+- [ ] 驗證 10 人與 12 人完整現場流程的部署測試條件
+- [ ] 回報 iPhone 部署驗證通過／未通過與具體問題
+- [x] 部署 Blocker：Expo／EAS 授權未完成，TestFlight 暫停且不再要求 Token
+- [x] 整理 V0.2 MVP 完成項目、未完成項目與下一階段工作
+- [x] 驗證並提供最新 PickleSmart MVP 開啟網址
+- [x] 追蹤「我要參加」到智慧分組結果的完整球員資料流
+- [x] 確認固定 NPC 示範球員與首頁參加人數脫鉤的根因
+- [x] 提出真實新球友加入與報到的最小修正方案，不重寫核心演算法
+- [x] 設計 10、11、12、13 人情境的新增球員與分組輸入驗證
+- [x] 將首頁參加人數改為由共享今日球員名單推導
+- [x] 新增真實球友姓名、球技、性別的加入並自動報到流程
+- [x] 讓今日名單與智慧分組讀取相同的共享球員資料來源
+- [x] 實作 11／13 人時由主持人選擇 1 位本輪輪休的外層規則
+- [x] 驗證 10、11、12、13 人時新增球友均存在於智慧分組輸入與結果
+- [x] 盤點所有 demoPlayers 與固定 12 人在正式活動流程的引用
+- [x] 建立完全隔離的示範教學入口、NPC 名單與示範流程狀態
+- [x] 將真實今日活動名單改為不以 demoPlayers 作為初始或回退資料
+- [x] 確保首頁、今日分組與返回流程共用同一份真實活動名單
+- [x] 驗證示範教學不影響真實活動，真實活動不影響示範 NPC
+- [x] 驗證真實活動 12→13、13 人輪休與返回後人數持續性
+- [x] 正式驗收：確認本次僅驗證既有 V0.2.1 架構，不新增移除球友或其他功能
+- [x] 正式驗收：手動建立 12 位真實球友並確認首頁與今日分組一致
+- [x] 正式驗收：加入第 13 位真實球友並確認跨頁人數保持 13
+- [x] 正式驗收：13 人選 1 人輪休後完成智慧分組與四輪輪轉
+- [x] 正式驗收：返回首頁、重新進入分組及示範教學後確認資料持續與隔離
+- [x] iPhone 實機驗收：確認僅診斷部署路徑，不修改 MVP 功能且不索取 Expo Token
+- [x] iPhone 實機驗收：檢查 Tunnel 的 manifest 與完整 iOS bundle 穩定性
+- [x] iPhone 實機驗收：使用者已在 Expo Go 成功開啟 PickleSmart 首頁
+- [ ] 最終資料隔離驗收：確認 2 位正式玩家不含任何示範 NPC
+- [ ] 最終資料隔離驗收：示範 12 人流程不改變正式活動人數
+- [ ] 最終資料隔離驗收：示範 13 人輪休與四輪流程不改變正式活動人數
+- [ ] 最終資料隔離驗收：程式中 demoPlayers 僅供示範教學，todayPlayers 僅供正式活動
+- [x] 盤點正式活動玩家生命週期與結束比賽可插入位置
+- [x] 建立本機球友資料庫與本次新增球友追蹤，不納入示範 NPC
+- [x] 新增正式活動的結束比賽確認、保留球友與二次確認刪除流程
+- [x] 建立比賽結束摘要與查看球友資料畫面
+- [x] 將正式活動與本機球友資料安全保存於裝置端，絕不保存示範 NPC
+- [x] 驗證保留、刪除、既有球友保護、示範隔離及 12／13 人回歸流程
+- [x] iPhone 實機驗收：不重試不穩 Tunnel，評估 EAS／TestFlight 作為替代路徑
+- [ ] iPhone 實機驗收：確認核心真實活動與示範教學流程的可執行驗收方法
+- [ ] iPhone 實機驗收：回報 Tunnel、EAS／TestFlight、Bug 與現場測試狀態
+- [ ] iPhone 實機驗收：確認結束比賽的保留、刪除、名單重設與球友資料流程
+- [ ] iPhone 實機驗收：確認十二／十三人正式流程與示範 NPC 隔離
+- [x] iPhone 實機驗收：記錄 Expo Go 無法下載 iOS entry.bundle，暫停功能驗收
+- [x] iPhone 連線修復：實測 Metro、Tunnel、iOS manifest 與完整 entry.bundle
+- [x] iPhone 連線修復：使用者確認 Tunnel 恢復後可再次進入首頁
+- [x] iPhone 連線診斷：記錄同一 iOS entry.bundle 再次在實機下載失敗
+- [x] iPhone 連線診斷：檢查目前 Metro、官方 Tunnel、manifest 與完整 bundle
+- [x] iPhone 連線診斷：判定 Tunnel 是否仍適合作為實機驗收路徑與替代阻礙
+- [x] 實機環境診斷：確認 Metro、公開 URL、Tunnel 與 iPhone 網路路徑，不修改 App 原始碼
+- [x] 實機環境診斷：評估 LAN、Expo Tunnel 與安裝版的穩定驗收可行性
+- [ ] 實機環境診斷：回報根因與建議方式，等待使用者確認後才執行環境操作
+- [x] EAS／TestFlight：唯讀檢查 Expo 授權、iOS 簽署與分發前置條件，功能凍結
+- [ ] EAS／TestFlight：建立 iOS Build 並提交至 TestFlight，不修改 App 功能
+- [ ] EAS／TestFlight：回報安裝可用性與實機驗收起點
+- [x] 部署授權：以瀏覽器安全完成 Expo 登入，不在對話傳送 token 或密碼
+- [ ] 部署授權：確認 Apple Developer 與 App Store Connect 的角色與簽署前置條件
+- [ ] 部署授權：先驗證 EAS iOS Build，成功後才處理 TestFlight
+- [x] 部署授權：改用不需複製 token 的 Expo CLI 瀏覽器授權流程
+- [x] 部署設定：依使用者同意在 app.config.ts 加入 EAS projectId，僅供專案連結
+- [x] 部署設定：依使用者同意連結 Expo 專案 ID，不變更 App 功能或資料邏輯
+- [x] 部署設定：在 kobes0513s-teami 團隊建立 slug 為 picklesmart 的 Expo 專案並重新連結
+- [x] 結束比賽診斷：追蹤正式 UI 入口、disabled 條件、活動狀態與 onPress 導航
+- [x] 結束比賽診斷：回報根因與最小修正方案，不改動分組、輪轉或示範教學
+- [x] 結束比賽修正：依核准方案調整啟用條件與兩段確認，僅影響正式輪轉頁
+- [x] 首頁提示：顯示已保留球友數與「球友資料」加入活動入口，不改動資料邏輯
+- [x] 首頁提示驗收：確認保留後人數為 0、手動加入後才增加、刪除與示範隔離不變
+- [ ] iPhone 連線修復：只在診斷證實後採取單一路徑修復並提供新連結
+- [x] 部署策略：依使用者要求暫停 Apple App Store Connect、Apple Developer、TestFlight 與 production iOS Build
+- [x] MVP 驗證：盤點核心功能、資料流程、智慧分組與輪轉排程的測試覆蓋
+- [x] MVP 驗證：完成正式活動與示範教學資料隔離的回歸驗證
+- [x] MVP 驗證：完成 10／11／12／13 人、輪休與四輪輪轉的回歸驗證
+- [x] MVP 驗證：完成凍結 MVP 的完整功能回歸與 TypeScript 型別檢查
+- [x] MVP 驗證：整理功能完成狀態、已知限制與下一輪實機驗收建議
+- [x] MVP 實機流程驗證：建立新增球友→報到→分組→比賽→結束→下一場的非部署驗收案例
+- [x] MVP 實機流程驗證：驗證 10／11／12／13 人分組與奇數輪休
+- [x] MVP 實機流程驗證：驗證保留／刪除、下一場名單與球友資料的完整生命週期
+- [x] MVP 實機流程驗證：驗證四輪輪轉、下一輪限制及現場操作 UI 接線
+- [x] MVP 實機流程驗證：執行完整回歸並整理 iPhone 手動驗收步驟與下一階段建議
+- [x] 實機 MVP 驗收：建立 10 人正式活動並完成新增、報到與分組起點確認
+- [ ] 實機 MVP 驗收：由 10 人新增至 13 人，確認輪休、分組與四輪輪轉
+- [ ] 實機 MVP 驗收：驗證結束比賽後的保留／刪除與下一場資料狀態
+- [ ] 實機 MVP 驗收：驗證示範教學不影響完成後的正式下一場活動
+- [ ] 實機 MVP 驗收：整理 10 人至 13 人現場流程結果與任何問題
+- [x] Web MVP 現場驗收：10 人新增、報到、智慧分組、比賽與結束比賽
+- [x] Web MVP 現場驗收：12 人兩組各 6 人、四輪三球場輪轉與每輪上場確認
+- [ ] Web MVP 現場驗收：13 人每輪輪休、輪休公平性與下一輪重新加入
+- [ ] Web MVP 現場驗收：球友離開、保留或刪除、重新加入與報到狀態
+- [ ] Web MVP 現場驗收：完整回歸與逐項驗收結果回報
+- [x] 13 人輪休修正：以最小修改實作四輪輪休輪替，上一輪休息者下一輪重新加入
+- [x] 13 人輪休修正：驗證每輪 12 人上場、1 人休息、無連續輪休與輪休次數均衡
+- [x] 13 人輪休修正：回歸驗證 10／11／12 人既有分組與輪轉流程不受影響
+- [ ] 13 人輪休修正：回報四輪上場與輪休名單，供使用者人工確認
+- [x] 13 人輪轉顯示除錯：追蹤確認分組後未顯示輪轉名單的根因
+- [x] 13 人輪轉顯示除錯：僅修正阻礙名單顯示的最小問題並完成回歸驗證
+- [x] 智慧輪轉擴充：盤點 8 至 13 人實際多輪分組、輪休與既有 12 人三球場規則的最小修改邊界
+- [x] 智慧輪轉擴充：實作 8 人以上各輪實際分組、必要輪休與下一輪重新加入
+- [x] 智慧輪轉擴充：驗證 8、10、11、12、13 人每輪分組確實變化且輪休正確
+- [x] 智慧輪轉擴充：回歸驗證正式資料、示範隔離、結束比賽與既有分組流程
+- [x] 智慧輪轉擴充：使用者確認 8／10／11 人採 2 面球場與輪休輪替，12 人保留 3 面球場全上場，13 人採 3 面球場與每輪 1 人輪休
+- [x] 結束比賽除錯：追蹤按鈕啟用、Web 點擊與確認流程未顯示的根因
+- [x] 結束比賽除錯：最小修正確認流程並回歸驗證保留／刪除與下一場狀態
+- [x] 名單確認門檻：確認已報到少於 2 位時不可確認今日球員，並顯示原因
+- [x] 名單確認門檻：驗證 2 位以上已報到可正常確認、分組與輪轉
+- [x] 名單確認狀態除錯：修正名單清空或還原後仍保留「已確認」的狀態不一致
+- [x] 名單確認狀態除錯：驗證 0／1／2 位已報到、下一場活動與分組流程一致性
+- [x] Supabase 規劃：唯讀盤點目前球友、活動、報到、分組與輪轉資料的儲存方式
+- [x] Supabase 規劃：檢查 SDK、環境變數、Git 忽略規則與密鑰外洩風險
+- [x] Supabase 規劃：提出 MVP 最小資料表、關聯、欄位與資料遷移範圍
+- [x] Supabase 規劃：提出安全 API 分層、環境變數與部署建議，待使用者確認後才實作
+- [x] Supabase Schema 審核：定義 5 張 PostgreSQL Table 的完整欄位、PK、FK、約束與索引
+- [x] Supabase Schema 審核：定義 Email／密碼主持人登入下的 RLS Policy
+- [x] Supabase Schema 審核：定義智慧分組與四輪輪轉 JSONB 快照格式
+- [x] Supabase Schema 審核：定義 AsyncStorage 遷移對照、前端修改檔案與讀寫流程
+- [x] Supabase Schema 審核：交付完整規格，等待使用者確認後才建立 migration
+- [x] Supabase Schema 修正：核對 13 人先輪休 1 人、再以 12 人執行 createSmartGroups 的實際流程
+- [x] Supabase Schema 修正：明確區分 grouping 總參加者、分組輸入者與輪休者
+- [x] Supabase Schema 修正：加入 8–13 人各輪上場／輪休數量與輪休輪替的 SQL 完整性檢查
+- [x] Supabase Schema 修正：驗證 8、9、10、11、12、13 人排程及 13 人下一輪重新加入
+- [x] Supabase Schema 修正：交付修改前後差異與最終 CHECK，等待再次確認
+- [x] Supabase Migration Preflight：檢查 grouping_snapshots 最終欄位、集合關係與 CHECK
+- [x] Supabase Migration Preflight：檢查 rotation_schedules 的 8–13 人逐輪 JSONB 完整性
+- [x] Supabase Migration Preflight：檢查五張 Table 的 RLS、權限與受控 RPC
+- [x] Supabase Migration Preflight：檢查 DDL／FK／FUNCTION／RPC 建立順序與重複執行風險
+- [x] Supabase Migration Preflight：掃描 destructive operation，確認不會修改 App 與既有本機資料
+- [x] Supabase Migration Preflight：輸出 PASS／FAIL 與是否可執行 migration 的明確判定
+- [ ] Supabase Blocker 修正：撤銷 4 個內部 helper／validator Function 的公開 EXECUTE
+- [ ] Supabase Blocker 修正：將 2 個 SECURITY DEFINER RPC 設為空 search_path 並確認完整 schema reference
+- [ ] Supabase Blocker 修正：必要 JSONB 欄位缺漏、null、型別錯誤與非陣列一律拒絕
+- [ ] Supabase Migration：建立正式 timestamp migration，不含 DROP／TRUNCATE／DELETE FROM
+- [ ] Supabase Runtime：本機隔離 PostgreSQL 建立 5 Table、PK／FK／CHECK／Index
+- [ ] Supabase Runtime：驗證 anon、未登入、跨主持人、直接 DELETE 與 15 個 RLS Policy
+- [ ] Supabase Runtime：驗證 2 個 RPC 的 owner 隔離、保留／刪除與歷史保護
+- [ ] Supabase Runtime：驗證 Demo NPC 不進入正式資料與 8–13 人六種四輪排程
+- [ ] Supabase Runtime：彙整所有測試、剩餘 Blocker 與最終 Preflight 判定
+
+- [x] 整理目前 PickleSmart MVP 的 Expo 開啟與預覽路徑，驗證 Metro／Web／Expo manifest，不修改核心功能
+
+- [x] 唯讀盤點 MVP 是否遺漏歷史球友名單保存、查看與重新加入活動流程
+
+- [ ] 修正正式活動輪轉頁未顯示輪轉名單的阻礙性 Bug，維持既有分組與輪轉規則
+
+- [x] 唯讀比對 Manus 工作區與 GitHub motionfieldtech-del/PickleSmart main branch 的完整 App 原始碼、設定、測試與 Supabase 檔案
+
+- [ ] 新增 RPE 6–20 到 ActivityLoadLevel L1–L5 的集中式 domain logic 與邊界測試，不修改既有分組、輪轉或 production Supabase
+
+- [x] 建立目前已通過測試版本的 Web 實機測試預覽，核對 GitHub main、網址與資料儲存方式，不發布行動版或修改 Supabase
+
+- [x] 依 pasted_content_3.txt 實作 RPE 輸入＋L1–L5 活動負荷顯示，以 02bfe27 為基準且不修改 AFS、分組、輪轉或 Production Supabase
+
+- [x] 唯讀確認 Web MVP 驗收基準版 commit、工作樹與 GitHub main 同步狀態，不開始 Supabase 雲端同步
+
+- [x] 只同步驗收 commit 6414f515 至 motionfieldtech-del/PickleSmart main，排除本機 todo.md，不開始 Supabase 雲端同步
+
+- [x] 唯讀審核 GitHub main 6414f515 的 Supabase 五表 migration、RLS、8–13／8–16 規則與 AsyncStorage/localStorage 狀態
+
+- [x] 唯讀模擬現有 grouping／rotation 在 8–16 人四輪規格下的 P0–P3 與 Global Validation，產出報告且不修改程式或資料
